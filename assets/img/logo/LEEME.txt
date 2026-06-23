@@ -1,0 +1,4 @@
+# Carpeta para Logos
+Guardá acá tus logotipos en formato `.png` o `.svg`.
+- Logo principal: renombralo como `logo.png`
+- Favicon: renombralo como `favicon.png`

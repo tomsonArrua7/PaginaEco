@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Directorio de correos electrónicos oficiales y contactos útiles de la Facultad de Ciencias Económicas." />
+  <meta name="theme-color" content="#1A2B4A" />
+  <title>Mails de Interés | DND Económicas</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="assets/img/logo/favicon.png" type="image/png" />
+  <style>
+    .mails-list {
+      max-width: var(--max-w-md);
+      margin-inline: auto;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════
+     NAVIGATION
+═══════════════════════════════════════════ -->
+<nav class="nav scrolled" role="navigation" aria-label="Menú principal">
+  <div class="container">
+    <div class="nav__inner">
+
+      <a href="index.html" class="nav__logo" aria-label="DND Económicas — Inicio">
+        <img src="assets/img/logo/logo.png" alt="Logo DND" class="nav__logo-img"
+             onerror="this.style.display='none'" />
+        <span class="nav__logo-text">DND <span>Económicas</span></span>
+      </a>
+
+      <div class="nav__menu" role="list">
+        <a href="index.html"            class="nav__link"         role="listitem">Inicio</a>
+        <a href="estudio.html"          class="nav__link"         role="listitem">Estudio</a>
+        <a href="planes-de-estudio.html"class="nav__link"         role="listitem">Planes</a>
+        <a href="proyectos.html"        class="nav__link"         role="listitem">Proyectos</a>
+        <a href="ingresantes.html"      class="nav__link"         role="listitem">Ingresantes</a>
+      </div>
+
+      <a href="index.html#sumate" class="btn btn--primary nav__cta">Sumate →</a>
+
+      <button class="nav__burger" id="nav-burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="nav__mobile" id="mobile-menu" role="dialog" aria-label="Menú móvil">
+  <a href="index.html"            class="nav__mobile-link">Inicio</a>
+  <a href="estudio.html"          class="nav__mobile-link">Estudio</a>
+  <a href="planes-de-estudio.html"class="nav__mobile-link">Planes de Estudio</a>
+  <a href="proyectos.html"        class="nav__mobile-link">Proyectos</a>
+  <a href="mails.html"            class="nav__mobile-link nav__mobile-link--active">Mails de Interés</a>
+  <a href="recomendaciones.html"  class="nav__mobile-link">Recomendaciones</a>
+  <a href="ingresantes.html"      class="nav__mobile-link">Ingresantes</a>
+  <a href="index.html#sumate" class="btn btn--primary btn--full mt-4" style="max-width:280px">Sumate a DND →</a>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     PAGE BODY
+═══════════════════════════════════════════ -->
+<main class="page-body">
+
+  <header class="page-header">
+    <div class="container container--sm">
+      <span class="section-tag" style="color: rgba(255,255,255,0.7)">Directorio Útil</span>
+      <h1>Mails de Interés</h1>
+      <p>
+        Encontrá rápidamente y copiá las direcciones de correo oficiales de las distintas secretarías e institutos de la facultad.
+      </p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="mails-list info-list">
+
+        <!-- Alumnado -->
+        <div class="info-item">
+          <div class="info-item__label">Dirección de Alumnado</div>
+          <div class="info-item__value">
+            <span class="mail-address">alumnado-fce@unr.edu.ar</span>
+            <button class="copy-btn" aria-label="Copiar correo de Alumnado">Copiar</button>
+          </div>
+        </div>
+
+        <!-- Bienestar -->
+        <div class="info-item">
+          <div class="info-item__label">Secretaría de Bienestar Estudiantil</div>
+          <div class="info-item__value">
+            <span class="mail-address">bienestar-fce@unr.edu.ar</span>
+            <button class="copy-btn" aria-label="Copiar correo de Bienestar">Copiar</button>
+          </div>
+        </div>
+
+        <!-- Secretaría Académica -->
+        <div class="info-item">
+          <div class="info-item__label">Secretaría Académica</div>
+          <div class="info-item__value">
+            <span class="mail-address">academica-fce@unr.edu.ar</span>
+            <button class="copy-btn" aria-label="Copiar correo de Secretaría Académica">Copiar</button>
+          </div>
+        </div>
+
+        <!-- Relaciones Internacionales -->
+        <div class="info-item">
+          <div class="info-item__label">Relaciones Internacionales</div>
+          <div class="info-item__value">
+            <span class="mail-address">rrii-fce@unr.edu.ar</span>
+            <button class="copy-btn" aria-label="Copiar correo de Relaciones Internacionales">Copiar</button>
+          </div>
+        </div>
+
+        <!-- Biblioteca -->
+        <div class="info-item">
+          <div class="info-item__label">Biblioteca Central (Consultas)</div>
+          <div class="info-item__value">
+            <span class="mail-address">biblioteca-fce@unr.edu.ar</span>
+            <button class="copy-btn" aria-label="Copiar correo de Biblioteca Central">Copiar</button>
+          </div>
+        </div>
+
+        <!-- Mesa de Entradas -->
+        <div class="info-item">
+          <div class="info-item__label">Mesa de Entradas</div>
+          <div class="info-item__value">
+            <span class="mail-address">entradas-fce@unr.edu.ar</span>
+            <button class="copy-btn" aria-label="Copiar correo de Mesa de Entradas">Copiar</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════ -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__bottom" style="margin-top: 0; padding-top: 0; border: none;">
+      <span>© 2025 DND Económicas · FCE</span>
+      <a href="index.html" class="footer__link">← Volver al Inicio</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  // ── COPY TO CLIPBOARD LOGIC ───────────────────────────────
+  const copyButtons = document.querySelectorAll('.copy-btn');
+
+  copyButtons.forEach(btn => {
+    btn.addEventListener('click', async () => {
+      const container = btn.closest('.info-item__value');
+      const addressSpan = container.querySelector('.mail-address');
+      const textToCopy = addressSpan.textContent;
+
+      try {
+        await navigator.clipboard.writeText(textToCopy);
+        
+        // Show success state
+        btn.textContent = 'Copiado';
+        btn.classList.add('copied');
+
+        // Reset state after 2 seconds
+        setTimeout(() => {
+          btn.textContent = 'Copiar';
+          btn.classList.remove('copied');
+        }, 2000);
+      } catch (err) {
+        // Fallback for older browsers
+        const textarea = document.createElement('textarea');
+        textarea.value = textToCopy;
+        textarea.style.position = 'fixed'; // prevent scrolling to bottom
+        document.body.appendChild(textarea);
+        textarea.select();
+        try {
+          document.execCommand('copy');
+          btn.textContent = 'Copiado';
+          btn.classList.add('copied');
+          setTimeout(() => {
+            btn.textContent = 'Copiar';
+            btn.classList.remove('copied');
+          }, 2000);
+        } catch (fallbackErr) {
+          console.error('No se pudo copiar el texto: ', fallbackErr);
+        }
+        document.body.removeChild(textarea);
+      }
+    });
+  });
+</script>
+</body>
+</html>

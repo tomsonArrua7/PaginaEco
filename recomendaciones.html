@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Recomendaciones de materias en DND Económicas. Pedí consejos o aportá tu propia experiencia para ayudar a otros estudiantes." />
+  <meta name="theme-color" content="#1A2B4A" />
+  <title>Recomendaciones | DND Económicas</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="assets/img/logo/favicon.png" type="image/png" />
+  <style>
+    .reco-container {
+      max-width: var(--max-w-md);
+      margin-inline: auto;
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-10);
+    }
+    .reco-card {
+      background: var(--white);
+      border-radius: var(--radius-xl);
+      padding: var(--sp-10);
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--border);
+      text-align: center;
+      transition: transform var(--tr);
+    }
+    .reco-card:hover {
+      transform: translateY(-4px);
+    }
+    .reco-card__icon {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto var(--sp-5);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════
+     NAVIGATION
+═══════════════════════════════════════════ -->
+<nav class="nav scrolled" role="navigation" aria-label="Menú principal">
+  <div class="container">
+    <div class="nav__inner">
+
+      <a href="index.html" class="nav__logo" aria-label="DND Económicas — Inicio">
+        <img src="assets/img/logo/logo.png" alt="Logo DND" class="nav__logo-img"
+             onerror="this.style.display='none'" />
+        <span class="nav__logo-text">DND <span>Económicas</span></span>
+      </a>
+
+      <div class="nav__menu" role="list">
+        <a href="index.html"            class="nav__link"         role="listitem">Inicio</a>
+        <a href="estudio.html"          class="nav__link"         role="listitem">Estudio</a>
+        <a href="planes-de-estudio.html"class="nav__link"         role="listitem">Planes</a>
+        <a href="proyectos.html"        class="nav__link"         role="listitem">Proyectos</a>
+        <a href="ingresantes.html"      class="nav__link"         role="listitem">Ingresantes</a>
+      </div>
+
+      <a href="index.html#sumate" class="btn btn--primary nav__cta">Sumate →</a>
+
+      <button class="nav__burger" id="nav-burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="nav__mobile" id="mobile-menu" role="dialog" aria-label="Menú móvil">
+  <a href="index.html"            class="nav__mobile-link">Inicio</a>
+  <a href="estudio.html"          class="nav__mobile-link">Estudio</a>
+  <a href="planes-de-estudio.html"class="nav__mobile-link">Planes de Estudio</a>
+  <a href="proyectos.html"        class="nav__mobile-link">Proyectos</a>
+  <a href="mails.html"            class="nav__mobile-link">Mails de Interés</a>
+  <a href="recomendaciones.html"  class="nav__mobile-link nav__mobile-link--active">Recomendaciones</a>
+  <a href="ingresantes.html"      class="nav__mobile-link">Ingresantes</a>
+  <a href="index.html#sumate" class="btn btn--primary btn--full mt-4" style="max-width:280px">Sumate a DND →</a>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     PAGE BODY
+═══════════════════════════════════════════ -->
+<main class="page-body">
+
+  <header class="page-header">
+    <div class="container container--sm">
+      <span class="section-tag" style="color: rgba(255,255,255,0.7)">Experiencia Compartida</span>
+      <h1>Recomendaciones de Materias</h1>
+      <p>
+        Queremos que tomes la mejor decisión al inscribirte. Enterate qué opinan otros estudiantes de las materias o sumá tu aporte.
+      </p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="reco-container">
+
+        <!-- Pedir Recomendaciones -->
+        <div class="reco-card">
+          <div class="reco-card__icon" style="background: rgba(192,57,43,0.08); color: var(--red);">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <h2 class="mb-3">¿Vas a cursar una materia?</h2>
+          <p class="mb-6" style="font-size: var(--fs-md); max-width: 45ch; margin-inline: auto;">
+            "Al principio de cada cuatrimestre pedinos recomendaciones de las materias que vayas a cursar".
+          </p>
+          <a href="https://instagram.com/TU_USUARIO" target="_blank" rel="noopener" class="btn btn--primary btn--lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            Escribinos en Instagram
+          </a>
+        </div>
+
+        <!-- Aportar Experiencia -->
+        <div class="reco-card">
+          <div class="reco-card__icon" style="background: rgba(26,43,74,0.08); color: var(--navy);">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h2 class="mb-3">Aportá tu grano de arena</h2>
+          <p class="mb-6" style="font-size: var(--fs-md); max-width: 45ch; margin-inline: auto;">
+            "Ayudanos a seguir teniendo las recomendaciones más confiables completando este formulario con tu experiencia en las materias que ya hayas cursado".
+          </p>
+          <a href="https://docs.google.com/forms/d/e/TU_FORM_GOOGLE/viewform" target="_blank" rel="noopener" class="btn btn--navy btn--lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 1 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+            Completar Formulario de Aportes
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════ -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__bottom" style="margin-top: 0; padding-top: 0; border: none;">
+      <span>© 2025 DND Económicas · FCE</span>
+      <a href="index.html" class="footer__link">← Volver al Inicio</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

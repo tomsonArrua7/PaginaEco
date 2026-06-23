@@ -1,0 +1,3 @@
+# Carpeta para Fotos de la Feria del Libro
+Guardá acá las fotos correspondientes a las ferias del libro anteriores.
+- Nombres sugeridos: `foto-1.jpg`, `foto-2.jpg`, `foto-3.jpg`.

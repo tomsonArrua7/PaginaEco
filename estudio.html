@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Estudio en DND Económicas. Accedé a la biblioteca digital, la feria del libro, guías pre-parcial y sesiones de estudio." />
+  <meta name="theme-color" content="#1A2B4A" />
+  <title>Estudio | DND Económicas</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="assets/img/logo/favicon.png" type="image/png" />
+  <style>
+    /* Custom page-specific style tweaks */
+    .study-sec { display: none; padding-block: var(--sp-12); }
+    .study-sec.active { display: block; }
+    
+    .tab-btn {
+      flex: 1;
+      min-width: 130px;
+      text-align: center;
+      padding: 1rem;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      background: var(--white);
+      color: var(--navy);
+      transition: all var(--tr);
+      cursor: pointer;
+    }
+    
+    .tab-btn:hover {
+      border-color: var(--red);
+      transform: translateY(-2px);
+    }
+    
+    .tab-btn.active {
+      background: var(--navy);
+      color: var(--white);
+      border-color: var(--navy);
+      box-shadow: var(--shadow-navy);
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════
+     NAVIGATION
+═══════════════════════════════════════════ -->
+<nav class="nav scrolled" role="navigation" aria-label="Menú principal">
+  <div class="container">
+    <div class="nav__inner">
+
+      <a href="index.html" class="nav__logo" aria-label="DND Económicas — Inicio">
+        <img src="assets/img/logo/logo.png" alt="Logo DND" class="nav__logo-img"
+             onerror="this.style.display='none'" />
+        <span class="nav__logo-text">DND <span>Económicas</span></span>
+      </a>
+
+      <div class="nav__menu" role="list">
+        <a href="index.html"            class="nav__link"         role="listitem">Inicio</a>
+        <a href="estudio.html"          class="nav__link active"  role="listitem">Estudio</a>
+        <a href="planes-de-estudio.html"class="nav__link"         role="listitem">Planes</a>
+        <a href="proyectos.html"        class="nav__link"         role="listitem">Proyectos</a>
+        <a href="ingresantes.html"      class="nav__link"         role="listitem">Ingresantes</a>
+      </div>
+
+      <a href="index.html#sumate" class="btn btn--primary nav__cta">Sumate →</a>
+
+      <button class="nav__burger" id="nav-burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="nav__mobile" id="mobile-menu" role="dialog" aria-label="Menú móvil">
+  <a href="index.html"            class="nav__mobile-link">Inicio</a>
+  <a href="estudio.html"          class="nav__mobile-link nav__mobile-link--active">Estudio</a>
+  <a href="planes-de-estudio.html"class="nav__mobile-link">Planes de Estudio</a>
+  <a href="proyectos.html"        class="nav__mobile-link">Proyectos</a>
+  <a href="mails.html"            class="nav__mobile-link">Mails de Interés</a>
+  <a href="recomendaciones.html"  class="nav__mobile-link">Recomendaciones</a>
+  <a href="ingresantes.html"      class="nav__mobile-link">Ingresantes</a>
+  <a href="index.html#sumate" class="btn btn--primary btn--full mt-4" style="max-width:280px">Sumate a DND →</a>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     PAGE BODY
+═══════════════════════════════════════════ -->
+<main class="page-body">
+
+  <!-- Header Seccion -->
+  <header class="page-header">
+    <div class="container container--sm">
+      <span class="section-tag" style="color: rgba(255,255,255,0.7)">Espacio Académico</span>
+      <h1>Estudio</h1>
+      <p>
+        Te acompañamos durante todo el año en tus cursadas, parciales y finales con la biblioteca digital más completa de la FCE.
+      </p>
+    </div>
+  </header>
+
+  <!-- Botones de Navegación del Apartado Estudio -->
+  <section class="section" style="padding-bottom: 0;">
+    <div class="container">
+      <div class="flex flex-wrap gap-3" style="justify-content: center;" role="tablist" aria-label="Secciones de estudio">
+        <button class="tab-btn active" id="tab-biblioteca" role="tab" aria-selected="true" aria-controls="sec-biblioteca">Biblioteca Digital</button>
+        <button class="tab-btn" id="tab-feria" role="tab" aria-selected="false" aria-controls="sec-feria">Feria del Libro</button>
+        <button class="tab-btn" id="tab-guias" role="tab" aria-selected="false" aria-controls="sec-guias">Guías Pre Parcial</button>
+        <button class="tab-btn" id="tab-sesiones" role="tab" aria-selected="false" aria-controls="sec-sesiones">Sesiones de Estudio</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────────
+       A. BIBLIOTECA DIGITAL
+  ───────────────────────────────────────── -->
+  <section class="study-sec active" id="sec-biblioteca" role="tabpanel" aria-labelledby="tab-biblioteca">
+    <div class="container">
+      <div class="section-header">
+        <h2>Biblioteca Digital</h2>
+        <div class="divider"></div>
+        <p style="margin-top: 1rem; max-width: 60ch; margin-inline: auto;">
+          Seleccioná tu carrera para acceder directamente a la carpeta de Google Drive correspondiente, donde vas a encontrar apuntes, resúmenes y exámenes compartidos por los estudiantes.
+        </p>
+      </div>
+
+      <div class="planes-grid" style="margin-top: var(--sp-8);">
+        
+        <!-- Cs de Datos -->
+        <a href="https://drive.google.com/drive/folders/1qIMLjTTVEWyfRBaKwHkwGFAmqtmts8OL" target="_blank" rel="noopener" class="plan-card" style="border-color: var(--navy);">
+          <div class="plan-card__icon" style="background: rgba(26,43,74,0.08); color: var(--navy);">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <span class="plan-card__name">Cs. de Datos</span>
+          <span class="plan-card__sub" style="color: var(--red); font-weight: 700;">Ver Biblioteca de Drive ↗</span>
+        </a>
+
+        <!-- Economía -->
+        <a href="https://drive.google.com/drive/folders/1VAjeB1kPhOWOh4EMZ_4JbxbczujxZRoE" target="_blank" rel="noopener" class="plan-card" style="border-color: var(--navy);">
+          <div class="plan-card__icon" style="background: rgba(26,43,74,0.08); color: var(--navy);">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <span class="plan-card__name">Lic. en Economía</span>
+          <span class="plan-card__sub" style="color: var(--red); font-weight: 700;">Ver Biblioteca de Drive ↗</span>
+        </a>
+
+        <!-- Contador Público -->
+        <a href="https://drive.google.com/drive/folders/1rFKraGz7TIZrEEzOClqf9c7fwGO332GO" target="_blank" rel="noopener" class="plan-card" style="border-color: var(--navy);">
+          <div class="plan-card__icon" style="background: rgba(26,43,74,0.08); color: var(--navy);">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <span class="plan-card__name">Contador Público</span>
+          <span class="plan-card__sub" style="color: var(--red); font-weight: 700;">Ver Biblioteca de Drive ↗</span>
+        </a>
+
+        <!-- Turismo -->
+        <a href="https://drive.google.com/drive/folders/1CXGpIhjBgxv7cWp8Cv8501tfGwJCQAlh" target="_blank" rel="noopener" class="plan-card" style="border-color: var(--navy);">
+          <div class="plan-card__icon" style="background: rgba(26,43,74,0.08); color: var(--navy);">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <span class="plan-card__name">Lic. en Turismo</span>
+          <span class="plan-card__sub" style="color: var(--red); font-weight: 700;">Ver Biblioteca de Drive ↗</span>
+        </a>
+
+        <!-- Administración -->
+        <a href="https://drive.google.com/drive/folders/1qPQtSu5s5Fw9CImsCSpxQvDZdysIfqU0" target="_blank" rel="noopener" class="plan-card" style="border-color: var(--navy);">
+          <div class="plan-card__icon" style="background: rgba(26,43,74,0.08); color: var(--navy);">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <span class="plan-card__name">Lic. en Administración</span>
+          <span class="plan-card__sub" style="color: var(--red); font-weight: 700;">Ver Biblioteca de Drive ↗</span>
+        </a>
+
+        <!-- Cooperativismo -->
+        <a href="https://drive.google.com/drive/folders/1J0AB8fQKxMu9y2taUd9ZfDP1cCt8QBEf" target="_blank" rel="noopener" class="plan-card" style="border-color: var(--navy);">
+          <div class="plan-card__icon" style="background: rgba(26,43,74,0.08); color: var(--navy);">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <span class="plan-card__name">Tec. en Cooperativismo</span>
+          <span class="plan-card__sub" style="color: var(--red); font-weight: 700;">Ver Biblioteca de Drive ↗</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────────
+       B. FERIA DEL LIBRO
+  ───────────────────────────────────────── -->
+  <section class="study-sec" id="sec-feria" role="tabpanel" aria-labelledby="tab-feria">
+    <div class="container">
+      <div class="grid-2" style="align-items: center;">
+        
+        <div>
+          <span class="section-tag">Feria del Libro DND</span>
+          <h2 style="margin-bottom: 1.5rem;">Préstamo Gratuito de Material</h2>
+          <p class="mb-4">
+            Al inicio de cada cuatrimestre, llevamos adelante la Feria del Libro Estudiantil. Si necesitás apuntes, libros de texto oficiales o guías impresas, te los prestamos de manera 100% gratuita.
+          </p>
+          <p class="mb-4">
+            Recordá que para que este sistema funcione, es fundamental la devolución solidaria al final de la cursada.
+          </p>
+          
+          <div class="highlight-quote">
+            <p>“¡NOS AYUDAMOS ENTRE ESTUDIANTES!”</p>
+          </div>
+        </div>
+
+        <div>
+          <!-- Slider/Carrusel Fotos Feria -->
+          <div class="hero__carousel" id="feria-carousel" style="aspect-ratio: 16/9; max-width: 500px; margin-inline: auto;">
+            <div class="hero__carousel-track" id="feria-track">
+              <img class="hero__carousel-slide" src="assets/img/feria/foto-1.jpg" alt="Feria del Libro DND 1" onerror="this.src='assets/img/hero/foto-1.jpg'" />
+              <img class="hero__carousel-slide" src="assets/img/feria/foto-2.jpg" alt="Feria del Libro DND 2" onerror="this.src='assets/img/hero/foto-2.jpg'" />
+              <img class="hero__carousel-slide" src="assets/img/feria/foto-3.jpg" alt="Feria del Libro DND 3" onerror="this.src='assets/img/hero/foto-3.jpg'" />
+            </div>
+            
+            <button class="hero__carousel-btn hero__carousel-btn--prev" id="feria-prev" aria-label="Foto anterior">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button class="hero__carousel-btn hero__carousel-btn--next" id="feria-next" aria-label="Foto siguiente">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+
+            <div class="hero__carousel-dots" id="feria-dots" role="tablist"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Videos de la Feria -->
+      <div style="margin-top: var(--sp-12); border-top: 1px solid var(--border); padding-top: var(--sp-10);">
+        <h3 class="text-center mb-6" style="font-size: var(--fs-xl); color: var(--navy);">Nuestra Feria en Acción</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: var(--sp-8); max-width: 900px; margin-inline: auto;">
+          <div style="aspect-ratio: 16/9; border-radius: var(--radius-xl); overflow: hidden; background: var(--gray-100); box-shadow: var(--shadow-lg); border: 3px solid var(--navy-faint);">
+            <video src="assets/img/feria/video1.mp4" autoplay loop muted playsinline style="width: 100%; height: 100%; object-fit: cover; pointer-events: none;" onerror="this.parentNode.style.display='none'"></video>
+          </div>
+          <div style="aspect-ratio: 16/9; border-radius: var(--radius-xl); overflow: hidden; background: var(--gray-100); box-shadow: var(--shadow-lg); border: 3px solid var(--navy-faint);">
+            <video src="assets/img/feria/video2.mp4" autoplay loop muted playsinline style="width: 100%; height: 100%; object-fit: cover; pointer-events: none;" onerror="this.parentNode.style.display='none'"></video>
+          </div>
+          <div style="aspect-ratio: 16/9; border-radius: var(--radius-xl); overflow: hidden; background: var(--gray-100); box-shadow: var(--shadow-lg); border: 3px solid var(--navy-faint);">
+            <video src="assets/img/feria/video3.mp4" autoplay loop muted playsinline style="width: 100%; height: 100%; object-fit: cover; pointer-events: none;" onerror="this.parentNode.style.display='none'"></video>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────────
+       C. GUÍAS PRE PARCIAL
+  ───────────────────────────────────────── -->
+  <section class="study-sec" id="sec-guias" role="tabpanel" aria-labelledby="tab-guias">
+    <div class="container container--sm text-center">
+      <span class="section-tag">Preparate con todo</span>
+      <h2 class="mb-4">Guías de Estudio Impresas</h2>
+      <p class="mb-6" style="max-width: 50ch; margin-inline: auto;">
+        Tenemos guías impresas preparadas por estudiantes de años avanzados especialmente diseñadas para que rindas tus parciales de la mejor manera.
+      </p>
+
+      <button onclick="openModal('guias-modal')" class="btn btn--primary btn--lg">
+        ¿Cómo conseguir tu guía?
+      </button>
+
+      <div class="photo-grid photo-grid--3 mt-10" style="max-width: 600px; margin-inline: auto;">
+        <div class="photo-grid__item">
+          <img src="assets/img/guias/foto-1.jpg" alt="Guía pre-parcial DND" style="width:100%; height:100%; object-fit:cover;" onerror="this.src='assets/img/hero/foto-4.jpg'" />
+        </div>
+        <div class="photo-grid__item">
+          <img src="assets/img/guias/foto-2.jpg" alt="Guía pre-parcial DND" style="width:100%; height:100%; object-fit:cover;" onerror="this.src='assets/img/hero/foto-5.jpg'" />
+        </div>
+        <div class="photo-grid__item">
+          <img src="assets/img/guias/foto-3.jpg" alt="Guía pre-parcial DND" style="width:100%; height:100%; object-fit:cover;" onerror="this.src='assets/img/hero/foto-6.jpg'" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────────
+       D. SESIONES DE ESTUDIO
+  ───────────────────────────────────────── -->
+  <section class="study-sec" id="sec-sesiones" role="tabpanel" aria-labelledby="tab-sesiones">
+    <div class="container">
+      <div class="grid-2" style="align-items: center;">
+        
+        <div>
+          <span class="section-tag">Espacio de Apoyo</span>
+          <h2 style="margin-bottom: 1.5rem;">Sesiones de Estudio Colectivas</h2>
+          <p class="mb-4">
+            Creemos que la mejor forma de aprender es compartiendo conocimiento. Nos juntamos periódicamente en el buffet o aulas de la FCE para estudiar en grupo, resolver dudas complejas, repasar exámenes anteriores y apoyarnos en las materias más complicadas.
+          </p>
+
+          <div class="wa-cta">
+            <div class="wa-cta__icon">
+              <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </div>
+            <div class="wa-cta__text">
+              <p>Sumate a los grupos de WhatsApp y consultanos por las materias que no encuentres.</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-3">
+            <a href="https://wa.me/TU_NUMERO_1" target="_blank" rel="noopener" class="btn btn--navy">WhatsApp de Estudio</a>
+            <a href="https://wa.me/TU_NUMERO_2" target="_blank" rel="noopener" class="btn btn--outline">Consultas Académicas</a>
+          </div>
+        </div>
+
+        <div>
+          <!-- Slider/Carrusel Fotos Sesiones -->
+          <div class="hero__carousel" id="sesiones-carousel" style="aspect-ratio: 16/9; max-width: 500px; margin-inline: auto;">
+            <div class="hero__carousel-track" id="sesiones-track">
+              <img class="hero__carousel-slide" src="assets/img/sesiones/foto-1.jpg" alt="Sesión de estudio DND 1" />
+              <img class="hero__carousel-slide" src="assets/img/sesiones/foto-2.jpg" alt="Sesión de estudio DND 2" />
+              <img class="hero__carousel-slide" src="assets/img/sesiones/foto-3.jpg" alt="Sesión de estudio DND 3" />
+              <img class="hero__carousel-slide" src="assets/img/sesiones/foto-4.jpg" alt="Sesión de estudio DND 4" />
+            </div>
+            
+            <button class="hero__carousel-btn hero__carousel-btn--prev" id="sesiones-prev" aria-label="Foto anterior">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button class="hero__carousel-btn hero__carousel-btn--next" id="sesiones-next" aria-label="Foto siguiente">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+
+            <div class="hero__carousel-dots" id="sesiones-dots" role="tablist"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Videos de Sesiones -->
+      <div style="margin-top: var(--sp-12); border-top: 1px solid var(--border); padding-top: var(--sp-10);">
+        <h3 class="text-center mb-6" style="font-size: var(--fs-xl); color: var(--navy);">Nuestras Sesiones en Acción</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: var(--sp-8); max-width: 900px; margin-inline: auto;">
+          <div style="aspect-ratio: 16/9; border-radius: var(--radius-xl); overflow: hidden; background: var(--gray-100); box-shadow: var(--shadow-lg); border: 3px solid var(--navy-faint);">
+            <video src="assets/img/sesiones/video1.mp4" autoplay loop muted playsinline style="width: 100%; height: 100%; object-fit: cover; pointer-events: none;" onerror="this.parentNode.style.display='none'"></video>
+          </div>
+          <div style="aspect-ratio: 16/9; border-radius: var(--radius-xl); overflow: hidden; background: var(--gray-100); box-shadow: var(--shadow-lg); border: 3px solid var(--navy-faint);">
+            <video src="assets/img/sesiones/video2.mp4" autoplay loop muted playsinline style="width: 100%; height: 100%; object-fit: cover; pointer-events: none;" onerror="this.parentNode.style.display='none'"></video>
+          </div>
+          <div style="aspect-ratio: 16/9; border-radius: var(--radius-xl); overflow: hidden; background: var(--gray-100); box-shadow: var(--shadow-lg); border: 3px solid var(--navy-faint);">
+            <video src="assets/img/sesiones/video3.mp4" autoplay loop muted playsinline style="width: 100%; height: 100%; object-fit: cover; pointer-events: none;" onerror="this.parentNode.style.display='none'"></video>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ═══════════════════════════════════════════
+     GUÍAS PRE PARCIAL MODAL
+═══════════════════════════════════════════ -->
+<div class="modal-overlay" id="guias-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal">
+    <div class="modal__header">
+      <div>
+        <span class="section-tag" style="margin-bottom:0.25rem;">FCE · DND</span>
+        <h3 id="modal-title" style="color:var(--navy); font-size:var(--fs-xl);">¿Cómo pedir tu Guía?</h3>
+      </div>
+      <button onclick="closeModal('guias-modal')" class="modal__close" aria-label="Cerrar ventana">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    
+    <div class="modal__content text-center">
+      <p class="mb-6" style="font-size: var(--fs-md); color: var(--text);">
+        "Acercate a la mesita antes de tus parciales y pedinos la guía de las materias que estés cursando para prepararte de la mejor manera".
+      </p>
+      
+      <div class="photo-grid photo-grid--3 mb-6">
+        <div class="photo-grid__item" style="aspect-ratio: 3/4;">
+          <img src="assets/img/guias/foto-1.jpg" alt="Guía pre-parcial DND" style="width:100%; height:100%; object-fit:cover;" onerror="this.src='assets/img/hero/foto-4.jpg'" />
+        </div>
+        <div class="photo-grid__item" style="aspect-ratio: 3/4;">
+          <img src="assets/img/guias/foto-2.jpg" alt="Guía pre-parcial DND" style="width:100%; height:100%; object-fit:cover;" onerror="this.src='assets/img/hero/foto-5.jpg'" />
+        </div>
+        <div class="photo-grid__item" style="aspect-ratio: 3/4;">
+          <img src="assets/img/guias/foto-3.jpg" alt="Guía pre-parcial DND" style="width:100%; height:100%; object-fit:cover;" onerror="this.src='assets/img/hero/foto-6.jpg'" />
+        </div>
+      </div>
+
+      <a href="https://instagram.com/TU_USUARIO" target="_blank" rel="noopener" class="btn btn--primary btn--full">
+        Consultar disponibilidad en Instagram
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════ -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__bottom" style="margin-top: 0; padding-top: 0; border: none;">
+      <span>© 2025 DND Económicas · FCE</span>
+      <a href="index.html" class="footer__link">← Volver al Inicio</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  // ── ESTUDIO PAGE TAB SWITCHING ────────────────────────────
+  const tabBtns = document.querySelectorAll('.tab-btn');
+  const sections = document.querySelectorAll('.study-sec');
+
+  tabBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      // Remove active from all tabs
+      tabBtns.forEach(b => {
+        b.classList.remove('active');
+        b.setAttribute('aria-selected', 'false');
+      });
+      // Add active to current
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected', 'true');
+
+      // Hide all sections
+      sections.forEach(sec => sec.classList.remove('active'));
+      // Show corresponding section
+      const targetSecId = btn.getAttribute('aria-controls');
+      document.getElementById(targetSecId).classList.add('active');
+    });
+  });
+
+  // Auto-activate tab from hash/url on page load
+  window.addEventListener('load', () => {
+    const hash = window.location.hash;
+    if (hash) {
+      const targetTab = document.querySelector(`.tab-btn[aria-controls="${hash.substring(1)}"]`);
+      if (targetTab) {
+        targetTab.click();
+        setTimeout(() => {
+          document.getElementById(hash.substring(1)).scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 100);
+      }
+    }
+  });
+
+  // Close modal when clicking outside overlay
+  const guiasModal = document.getElementById('guias-modal');
+  if (guiasModal) {
+    guiasModal.addEventListener('click', (e) => {
+      if (e.target === guiasModal) {
+        closeModal('guias-modal');
+      }
+    });
+  }
+</script>
+</body>
+</html>

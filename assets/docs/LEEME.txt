@@ -1,0 +1,3 @@
+# Carpeta para Documentos PDF
+Guardá acá tus archivos PDF descargables.
+- Guía de ingresantes: renombrala como `guia-ingresantes.pdf`

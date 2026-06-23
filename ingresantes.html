@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Información para nuevos estudiantes e ingresantes de la Facultad de Ciencias Económicas. Guía del ingresante, canales de difusión y ayuda." />
+  <meta name="theme-color" content="#1A2B4A" />
+  <title>Ingresantes FCE | DND Económicas</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="assets/img/logo/favicon.png" type="image/png" />
+  <style>
+    .ingresantes-cards {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--sp-8);
+      max-width: var(--max-w-md);
+      margin-inline: auto;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════
+     NAVIGATION
+═══════════════════════════════════════════ -->
+<nav class="nav scrolled" role="navigation" aria-label="Menú principal">
+  <div class="container">
+    <div class="nav__inner">
+
+      <a href="index.html" class="nav__logo" aria-label="DND Económicas — Inicio">
+        <img src="assets/img/logo/logo.png" alt="Logo DND" class="nav__logo-img"
+             onerror="this.style.display='none'" />
+        <span class="nav__logo-text">DND <span>Económicas</span></span>
+      </a>
+
+      <div class="nav__menu" role="list">
+        <a href="index.html"            class="nav__link"         role="listitem">Inicio</a>
+        <a href="estudio.html"          class="nav__link"         role="listitem">Estudio</a>
+        <a href="planes-de-estudio.html"class="nav__link"         role="listitem">Planes</a>
+        <a href="proyectos.html"        class="nav__link"         role="listitem">Proyectos</a>
+        <a href="ingresantes.html"      class="nav__link active"  role="listitem">Ingresantes</a>
+      </div>
+
+      <a href="index.html#sumate" class="btn btn--primary nav__cta">Sumate →</a>
+
+      <button class="nav__burger" id="nav-burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="nav__mobile" id="mobile-menu" role="dialog" aria-label="Menú móvil">
+  <a href="index.html"            class="nav__mobile-link">Inicio</a>
+  <a href="estudio.html"          class="nav__mobile-link">Estudio</a>
+  <a href="planes-de-estudio.html"class="nav__mobile-link">Planes de Estudio</a>
+  <a href="proyectos.html"        class="nav__mobile-link">Proyectos</a>
+  <a href="mails.html"            class="nav__mobile-link">Mails de Interés</a>
+  <a href="recomendaciones.html"  class="nav__mobile-link">Recomendaciones</a>
+  <a href="ingresantes.html"      class="nav__mobile-link nav__mobile-link--active">Ingresantes</a>
+  <a href="index.html#sumate" class="btn btn--primary btn--full mt-4" style="max-width:280px">Sumate a DND →</a>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     PAGE BODY
+═══════════════════════════════════════════ -->
+<main class="page-body">
+
+  <header class="page-header">
+    <div class="container container--sm">
+      <span class="section-tag" style="color: rgba(255,255,255,0.7)">Ingreso FCE</span>
+      <h1>Ingresantes FCE</h1>
+      <p>
+        Si estás arrancando la facultad o dando tus primeros pasos, preparamos este espacio con toda la información clave para ayudarte.
+      </p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="ingresantes-cards">
+
+        <!-- Column 1: Secundarios / Futuros Ingresantes -->
+        <div class="card" style="display:flex; flex-direction:column; justify-content:space-between; padding:var(--sp-8); border-radius:var(--radius-xl);">
+          <div>
+            <div class="card__icon card__icon--red">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+            </div>
+            <h2 class="mb-4">¿Estás en el Secundario?</h2>
+            <p class="mb-6" style="font-size: var(--fs-md);">
+              "Si estás en tu último año de secundario, contactanos por redes para conocer la FCE. Te ayudamos a programar la inscripción con la info más actualizada."
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <a href="https://instagram.com/TU_USUARIO" target="_blank" rel="noopener" class="btn btn--primary">Instagram</a>
+            <a href="assets/docs/guia-ingresantes.pdf" download class="btn btn--outline-red">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Descargar Guía de Ingresantes
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 2: Estudiantes de 1° Año -->
+        <div class="card" style="display:flex; flex-direction:column; justify-content:space-between; padding:var(--sp-8); border-radius:var(--radius-xl);">
+          <div>
+            <div class="card__icon card__icon--navy">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <h2 class="mb-4">¿Ya estás cursando 1° Año?</h2>
+            <p class="mb-6" style="font-size: var(--fs-md);">
+              "Sumate al canal de difusión para ser el primero en enterarte de todas las novedades de la FCE: fechas de finales, alertas de becas, talleres y eventos."
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <a href="https://wa.me/TU_NUMERO_COMUNIDAD" target="_blank" rel="noopener" class="btn btn--navy">Canal de WhatsApp</a>
+            <a href="https://instagram.com/TU_USUARIO" target="_blank" rel="noopener" class="btn btn--outline">Comunidad de Instagram</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════ -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__bottom" style="margin-top: 0; padding-top: 0; border: none;">
+      <span>© 2025 DND Económicas · FCE</span>
+      <a href="index.html" class="footer__link">← Volver al Inicio</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

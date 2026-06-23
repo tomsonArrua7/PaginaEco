@@ -1,0 +1,3 @@
+# Carpeta para Fotos/Videos de Sesiones de Estudio
+Guardá acá el material multimedia de las clases grupales o sesiones en curso.
+- Nombres sugeridos: `foto-1.jpg` o videos correspondientes.

@@ -1,0 +1,4 @@
+# Carpeta para Fotos del Footer Animado (Acción Diaria)
+Guardá acá las fotos del slider infinito continuo del pie de página.
+- Nombres sugeridos: `foto-1.jpg`, `foto-2.jpg`, `foto-3.jpg`, etc.
+- Estas fotos muestran la actividad diaria (termos, calculadoras, tote bags, etc.).

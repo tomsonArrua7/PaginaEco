@@ -1,0 +1,3 @@
+# Carpeta para Fotos de las Guías de Estudio
+Guardá acá las fotos de las tapas o del material impreso de las guías pre-parcial.
+- Nombres sugeridos: `foto-1.jpg`, `foto-2.jpg`, `foto-3.jpg`.

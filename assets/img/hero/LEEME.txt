@@ -1,0 +1,4 @@
+# Carpeta para Fotos del Hero (Carrusel Inicio)
+Guardá acá las fotos para el carrusel principal de la página de inicio.
+- Recomendado: 3 fotos en formato `.jpg` o `.png`.
+- Nombres sugeridos: `foto-1.jpg`, `foto-2.jpg`, `foto-3.jpg`.
